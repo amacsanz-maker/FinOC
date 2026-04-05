@@ -9,15 +9,16 @@ Generar un resumen diario en español de los videos recientes de canales de YouT
 3. Extraer título, fecha relativa, descripción y, si se puede, transcripción.
 4. Archivar el contenido en `youtube_archive/` por canal y fecha.
 5. Actualizar índice maestro, tags temáticos y transcripts si están disponibles.
-6. Resumir por canal:
+6. Revisar si aparecieron términos, conceptos o teorías nuevas y actualizar `LEARNING_MAP_MARKETS.md`.
+7. Resumir por canal:
    - tema principal
    - tesis o argumento central
    - implicación para mercados/economía
-7. Generar resumen conjunto:
+8. Generar resumen conjunto:
    - puntos en común
    - diferencias de enfoque
    - idea práctica del día
-8. Enviar email solo a `acidotony@gmail.com`.
+9. Enviar email solo a `acidotony@gmail.com`.
 
 ## Reglas
 - No enviar a ningún otro destinatario.
