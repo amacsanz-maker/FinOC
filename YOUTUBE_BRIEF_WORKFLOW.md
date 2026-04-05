@@ -1,0 +1,30 @@
+# YOUTUBE_BRIEF_WORKFLOW.md
+
+## Objetivo
+Generar un resumen diario en español de los videos recientes de canales de YouTube seleccionados y enviarlo por email a `acidotony@gmail.com` desde la cuenta local `amacsanz@gmail.com` cuando sea posible.
+
+## Flujo diario
+1. Revisar los canales configurados.
+2. Detectar videos nuevos del último día.
+3. Extraer título, fecha relativa, descripción y, si se puede, transcripción.
+4. Resumir por canal:
+   - tema principal
+   - tesis o argumento central
+   - implicación para mercados/economía
+5. Generar resumen conjunto:
+   - puntos en común
+   - diferencias de enfoque
+   - idea práctica del día
+6. Enviar email solo a `acidotony@gmail.com`.
+
+## Reglas
+- No enviar a ningún otro destinatario.
+- Si no hay videos nuevos, mandar un correo corto indicando que no hubo contenido nuevo relevante.
+- Priorizar precisión sobre velocidad.
+- Si no hay transcripción, inferir con cautela a partir de título + descripción y decirlo internamente.
+
+## Salida objetivo
+- Asunto breve y claro
+- Resumen por canal
+- Conclusión conjunta
+- Enfoque Telegram/email: corto, profesional, fácil de escanear

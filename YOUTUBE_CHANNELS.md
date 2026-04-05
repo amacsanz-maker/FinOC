@@ -1,0 +1,18 @@
+# YOUTUBE_CHANNELS.md - Canales seguidos
+
+## Restricción operativa
+- Resúmenes por email: **solo** a `acidotony@gmail.com`
+- Cuenta emisora deseada en Mail local: `amacsanz@gmail.com`
+- Idioma principal: español
+
+## Canales activos
+
+### José Luis Cava
+- URL: https://www.youtube.com/@JoseLuisCavatv
+- Tipo: mercados, bolsa, oro, Fed, sentimiento de mercado
+- Enfoque esperado: lectura táctica de mercado, S&P 500, oro, liquidez, narrativa macro
+
+### Marc Vidal
+- URL: https://www.youtube.com/@marc_vidal
+- Tipo: economía, tecnología, geopolítica, tendencias macro
+- Enfoque esperado: contexto macro, energía, banca, empleo, IA, economía estructural
