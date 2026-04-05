@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-04-05",
+  "channels": [
+    {
+      "channelId": "JoseLuisCava",
+      "name": "José Luis Cava",
+      "dates": ["2026-04-05"],
+      "topics": ["Fed", "liquidez", "S&P 500", "Nasdaq 100", "recesión", "oro", "geopolítica", "sentimiento"]
+    },
+    {
+      "channelId": "MarcVidal",
+      "name": "Marc Vidal",
+      "dates": ["2026-04-05"],
+      "topics": ["economía global", "energía", "banca", "mercados", "geopolítica", "IA", "empleo"]
+    }
+  ]
+}
