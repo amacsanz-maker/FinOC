@@ -16,10 +16,12 @@ Guardar, por canal y por fecha:
 ## Canales activos
 - José Luis Cava
 - Marc Vidal
+- Daniel Lacalle
 
 ## Estructura
 - `JoseLuisCava/YYYY-MM-DD/`
 - `MarcVidal/YYYY-MM-DD/`
+- `DanielLacalle/YYYY-MM-DD/`
 - `combined/YYYY-MM-DD-*.md`
 
 ## Reglas

@@ -16,3 +16,8 @@
 - URL: https://www.youtube.com/@marc_vidal
 - Tipo: economía, tecnología, geopolítica, tendencias macro
 - Enfoque esperado: contexto macro, energía, banca, empleo, IA, economía estructural
+
+### Daniel Lacalle
+- URL: https://www.youtube.com/@DanielLacalleOfficial
+- Tipo: macroeconomía, mercados, energía, política económica
+- Enfoque esperado: análisis macro-financiero, crecimiento, inflación, bancos centrales, energía y política económica

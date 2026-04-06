@@ -19,6 +19,11 @@ Te dejo el resumen de hoy de los canales seguidos:
 - Lectura macro/económica:
 - Idea clave:
 
+## Daniel Lacalle
+- Tema principal:
+- Lectura macro/mercados:
+- Idea clave:
+
 ## Coincidencias
 - 
 
