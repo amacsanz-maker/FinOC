@@ -21,3 +21,8 @@
 - URL: https://www.youtube.com/@DanielLacalleOfficial
 - Tipo: macroeconomía, mercados, energía, política económica
 - Enfoque esperado: análisis macro-financiero, crecimiento, inflación, bancos centrales, energía y política económica
+
+### KManuS88
+- URL: https://www.youtube.com/@KManuS88
+- Tipo: mercados, trading, análisis financiero
+- Enfoque esperado: lectura de mercado, opinión táctica, seguimiento de activos y contexto financiero

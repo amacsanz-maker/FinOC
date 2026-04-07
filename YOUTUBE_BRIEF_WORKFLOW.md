@@ -7,6 +7,7 @@ Canales seguidos actualmente:
 - José Luis Cava
 - Marc Vidal
 - Daniel Lacalle
+- KManuS88
 
 ## Flujo diario
 1. Revisar los canales configurados.

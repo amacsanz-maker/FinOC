@@ -24,6 +24,11 @@ Te dejo el resumen de hoy de los canales seguidos:
 - Lectura macro/mercados:
 - Idea clave:
 
+## KManuS88
+- Tema principal:
+- Lectura de mercado:
+- Idea clave:
+
 ## Coincidencias
 - 
 

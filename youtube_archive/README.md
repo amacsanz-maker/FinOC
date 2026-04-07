@@ -17,11 +17,13 @@ Guardar, por canal y por fecha:
 - José Luis Cava
 - Marc Vidal
 - Daniel Lacalle
+- KManuS88
 
 ## Estructura
 - `JoseLuisCava/YYYY-MM-DD/`
 - `MarcVidal/YYYY-MM-DD/`
 - `DanielLacalle/YYYY-MM-DD/`
+- `KManuS88/YYYY-MM-DD/`
 - `combined/YYYY-MM-DD-*.md`
 
 ## Reglas
