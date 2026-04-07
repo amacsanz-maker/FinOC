@@ -10,24 +10,32 @@ Hola Tony,
 Te dejo el resumen de hoy de los canales seguidos:
 
 ## José Luis Cava
-- Tema principal:
-- Lectura de mercado:
-- Idea clave:
+- Tópicos de finanzas tratados:
+- Noticias tratadas en el video:
+- Opiniones puntuales del YouTuber:
+- Temas de tecnología:
+- Otros temas:
 
 ## Marc Vidal
-- Tema principal:
-- Lectura macro/económica:
-- Idea clave:
+- Tópicos de finanzas tratados:
+- Noticias tratadas en el video:
+- Opiniones puntuales del YouTuber:
+- Temas de tecnología:
+- Otros temas:
 
 ## Daniel Lacalle
-- Tema principal:
-- Lectura macro/mercados:
-- Idea clave:
+- Tópicos de finanzas tratados:
+- Noticias tratadas en el video:
+- Opiniones puntuales del YouTuber:
+- Temas de tecnología:
+- Otros temas:
 
 ## KManuS88
-- Tema principal:
-- Lectura de mercado:
-- Idea clave:
+- Tópicos de finanzas tratados:
+- Noticias tratadas en el video:
+- Opiniones puntuales del YouTuber:
+- Temas de tecnología:
+- Otros temas:
 
 ## Coincidencias
 - 
@@ -38,5 +46,5 @@ Te dejo el resumen de hoy de los canales seguidos:
 ## Qué vigilar
 - 
 
-En resumen:
+## Resumen ejecutivo
 - 

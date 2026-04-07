@@ -16,14 +16,17 @@ Canales seguidos actualmente:
 4. Archivar el contenido en `youtube_archive/` por canal y fecha.
 5. Actualizar índice maestro, tags temáticos y transcripts si están disponibles.
 6. Revisar si aparecieron términos, conceptos o teorías nuevas y actualizar `LEARNING_MAP_MARKETS.md`.
-7. Resumir por canal:
-   - tema principal
-   - tesis o argumento central
-   - implicación para mercados/economía
+7. Resumir por canal separando explícitamente:
+   - tópicos de finanzas tratados
+   - noticias tratadas en el video
+   - opiniones puntuales del YouTuber
+   - temas de tecnología
+   - otros temas
 8. Generar resumen conjunto al final del día, una vez recogido el contenido publicado en la jornada:
    - puntos en común
    - diferencias de enfoque
-   - idea práctica del día
+   - qué vigilar
+   - resumen ejecutivo
 9. Enviar email solo a `acidotony@gmail.com`.
 
 ## Reglas
