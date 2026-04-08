@@ -1,0 +1,11 @@
+# OpenClaw local state
+.openclaw/
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.tmp
+
+# Optional local secrets/env
+.env
+.env.*
