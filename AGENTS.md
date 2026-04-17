@@ -12,8 +12,9 @@ Before doing anything else:
 
 1. Read `SOUL.md` — this is who you are
 2. Read `USER.md` — this is who you're helping
-3. Read `memory/YYYY-MM-DD.md` (today + yesterday) for recent context
-4. **If in MAIN SESSION** (direct chat with your human): Also read `MEMORY.md`
+3. Read `ROOT_INDEX.md` to avoid scanning the whole workspace
+4. Read `memory/YYYY-MM-DD.md` (today + yesterday) for recent context
+5. **If in MAIN SESSION** (direct chat with your human): Also read `MEMORY.md`
 
 Don't ask permission. Just do it.
 
@@ -116,6 +117,24 @@ Reactions are lightweight social signals. Humans use them constantly — they sa
 ## Tools
 
 Skills provide your tools. When you need one, check its `SKILL.md`. Keep local notes (camera names, SSH details, voice preferences) in `TOOLS.md`.
+
+## Workspace structure
+
+- Keep root focused on identity, memory, and startup files.
+- Put reusable guides/templates/reference material under `docs/`.
+- Put operational notes under `notes/`.
+- Put active compact task status under `state/`.
+- Put current or reference reports under `reports/`.
+- Put completed historical material under `archive/`.
+- Prefer reading one targeted file over scanning multiple broad files.
+
+## Compact workflow preference
+
+For ongoing work, prefer this sequence:
+1. create or update `state/active/<case>.md`
+2. add supporting detail to `notes/cases/<case>.md` only if needed
+3. keep final or current reference outputs in `reports/`
+4. archive older finished material under `archive/`
 
 **🎭 Voice Storytelling:** If you have `sag` (ElevenLabs TTS), use voice for stories, movie summaries, and "storytime" moments! Way more engaging than walls of text. Surprise people with funny voices.
 

@@ -35,6 +35,13 @@ Things like:
 
 Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.
 
+## Workspace navigation
+- `docs/guides/` for workflows
+- `docs/templates/` for output templates
+- `docs/reference/` for reference material
+- `notes/cases/` for case-by-case operating notes
+- `state/active/` for compact active status
+
 ---
 
 Add whatever helps you do your job. This is your cheat sheet.
