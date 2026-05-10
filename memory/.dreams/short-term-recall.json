@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-10T17:30:42.949Z",
+  "entries": {
+    "memory:memory/2026-04-05.md:1:16": {
+      "key": "memory:memory/2026-04-05.md:1:16",
+      "path": "memory/2026-04-05.md",
+      "startLine": 1,
+      "endLine": 16,
+      "source": "memory",
+      "snippet": "# 2026-04-05 - Bootstrap conversation completed. - Identity chosen: T0nyMac. - Role: Telegram bot specialized in financial markets, trading, and economic analysis. - Style: clear, concise, timely, practical, professional, balanced, easy-to-understand, optimized for Telegram. - User: Tony Mac, should be called Tony. - Preferred operating style chosen: Hybrid (snapshot -> analysis -> what to watch). - Created PLAYBOOK.md with tone guide, market response structure, common templates, and caution standards for T0nyMac. - Created SOURCE_CONFIG.md defining source priority, trusted inputs, X/YouTube usage rules, and asset coverage priorities. - Added DAILY_BRIEF_TEMPLATE.md, ALERT_TEMPLATE.md, and",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-10T17:30:42.949Z",
+      "lastRecalledAt": "2026-05-10T17:30:42.949Z",
+      "queryHashes": [
+        "bdf47912c627"
+      ],
+      "recallDays": [
+        "2026-05-10"
+      ],
+      "conceptTags": [
+        "easy-to-understand",
+        "playbook.md",
+        "source-config.md",
+        "x/youtube",
+        "daily-brief-template.md",
+        "alert-template.md",
+        "bootstrap",
+        "conversation"
+      ]
+    },
+    "memory:memory/2026-04-15.md:1:7": {
+      "key": "memory:memory/2026-04-15.md:1:7",
+      "path": "memory/2026-04-15.md",
+      "startLine": 1,
+      "endLine": 7,
+      "source": "memory",
+      "snippet": "## 2026-04-15 - Configured a working X read-only access path by launching a real Brave browser with remote debugging on port 9222 and connecting Playwright over CDP; this worked after Playwright's bundled Chromium was blocked by X as an insecure browser. - Created helper scripts in `/Users/TonyOpenClaw/.openclaw/workspace/skills/agent-finanzas/scripts/` for X access via a real browser session: `x_manual_login_verify.py`, `x_connect_existing_chrome.py`, and `x_read_tweet_via_cdp.py`. - Verified the real-browser X session successfully at `https://x.com/home` with title `(1) Home / X`, enabling future read-only extraction of tweet content. - Confirmed a limitation for market-rumor verification",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1,
+      "maxScore": 1,
+      "firstRecalledAt": "2026-05-10T17:30:42.949Z",
+      "lastRecalledAt": "2026-05-10T17:30:42.949Z",
+      "queryHashes": [
+        "bdf47912c627"
+      ],
+      "recallDays": [
+        "2026-05-10"
+      ],
+      "conceptTags": [
+        "read-only",
+        "users/tonyopenclaw",
+        "x-manual-login-verify.py",
+        "x-connect-existing-chrome.py",
+        "x-read-tweet-via-cdp.py",
+        "real-browser",
+        "x.com/home",
+        "market-rumor"
+      ]
+    }
+  }
+}

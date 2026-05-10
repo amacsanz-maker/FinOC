@@ -9,3 +9,6 @@
 # Optional local secrets/env
 .env
 .env.*
+
+# Local media captures
+archive/media/
